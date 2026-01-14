@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agromega | Innovando en el comercio agrícola</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="sidebar">
+        <div class="nav-links">
+            <a href="#hero">INICIO</a>
+            <a href="#about">NOSOTROS</a>
+            <a href="#products">PRODUCTOS</a>
+            <a href="#contact">CONTACTO</a>
+        </div>
+    </nav>
+
+    <nav class="mobile-nav">
+        <a href="#hero" class="mobile-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Inicio</span>
+        </a>
+        <a href="#about" class="mobile-link">
+            <i class="fa-solid fa-users"></i>
+            <span>Nosotros</span>
+        </a>
+        <a href="#products" class="mobile-link">
+            <i class="fa-solid fa-wheat-awn"></i>
+            <span>Productos</span>
+        </a>
+        <a href="#contact" class="mobile-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contacto</span>
+        </a>
+    </nav>
+
+    <main class="content">
+        <section id="hero" class="section hero-section">
+            <div class="hero-card">
+                <div class="hero-overlay" style="display: flex; flex-direction: column;">
+                    <img src="./assets/logo/logo-agromega-2025.svg" alt="logo agromega" style="width: 30%; padding-bottom: 32px;">
+                    <p style="font-size: 32px; padding-bottom: 48px; font-weight: 600;">Innovando en el comercio agrícola desde Guadalajara.</p>
+                    <a href="#contact" class="btn-accent">CONTÁCTANOS</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section white-section">
+            <div class="container flex-container">
+                <div class="column-image">
+                    <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=1000" alt="Agromega Campo" class="rounded-img">
+                </div>
+                <div class="column-text">
+                    <h2>Nosotros y Servicios</h2>
+                    <p>En Agromega, nos dedicamos a descontracturar el modelo de negocio agrícola actual. Desde nuestra fundación en 2001 en Guadalajara, hemos trabajado para <span style="font-weight: 700; color: var(--accent-color);">ofrecer soluciones integrales en nutrición vegetal, protección de cultivos y asesoría técnica de alta precisión</span>, generando un valor real y tangible para toda la cadena de proveeduría de manera sostenida.</p>
+                    <br>
+                    <p>Nuestros servicios especializados incluyen <span style="font-weight: 700; color: var(--accent-color);">levantamientos técnicos detallados, capacitación avanzada en equipos de precisión y una consultoría estratégica diseñada para maximizar la rentabilidad de su campo.</span> Nos enfocamos en construir relaciones de confianza a largo plazo, asegurando que cada productor cuente con las herramientas necesarias para enfrentar los retos del mercado moderno.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="section gray-section">
+            <div class="container flex-container">
+                <div class="column-image">
+                    <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=1000" alt="Agromega Campo" class="rounded-img">
+                </div>
+                <div class="column-text">
+                    <h2>Nuestra Oferta</h2>
+                    <p>Comercializamos productos de vanguardia directamente del fabricante. Contamos con una amplia gama de fertilizantes, herbicidas, fungicidas ecológicos y tecnología de riego.</p>
+                    <p>Orgullosos distribuidores autorizados de equipos <strong style="font-weight: 700; color: var(--accent-color);">Guarany</strong> y semillas certificadas de alta productividad.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2>Contacto</h2>
+                <p style="padding-bottom: 24px;"><i class="fa-solid fa-location-dot" style="color: tomato"></i> Pedro Parra Centeno 110 / Tlajomulco de Zúñiga</p>
+                <p style="padding-bottom: 24px;"><i class="fa-solid fa-phone-flip" style="color:  var(--accent-color);"></i> (33) 3798-1526 / (33) 3798-0637</p>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nombre completo">
+                    <input type="email" placeholder="Correo electrónico">
+                    <textarea placeholder="¿En qué podemos ayudarte?"></textarea>
+                    <button type="submit" class="btn-accent">ENVIAR MENSAJE</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
